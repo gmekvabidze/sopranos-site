@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>სოპრანოები — პერსონაჟები</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+  <style>
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background: radial-gradient(ellipse at top, #42252d 0%, #24191d 45%, #171214 100%);
+      color: #fff3e4;
+      font-family: Georgia, serif;
+    }
+
+    .characters-header {
+      padding: 56px 20px 40px;
+      text-align: center;
+    }
+
+    .characters-header h1 {
+      margin: 0 0 20px;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      font-weight: 700;
+    }
+
+    .return-link {
+      padding: 9px 18px;
+      border-radius: 6px;
+    }
+
+    .character-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .character-card {
+      width: 100%;
+      max-width: 290px;
+      overflow: hidden;
+      background-color: #2c2024;
+      color: #fff3e4;
+      border: 1px solid #6a4c50;
+      border-radius: 12px;
+    }
+
+    .tony-card {
+      justify-self: start;
+    }
+
+    .carmela-card {
+      justify-self: end;
+    }
+
+    .melfi-card {
+      grid-column: 1 / -1;
+      justify-self: center;
+    }
+
+    .character-photo {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: center 25%;
+    }
+
+    .character-card .card-text {
+      color: #dbc6b9;
+      font-size: 0.95rem;
+    }
+
+    .table-panel {
+      padding: clamp(16px, 3vw, 24px);
+      background-color: #21191c;
+      border: 1px solid #6a4c50;
+      border-radius: 12px;
+    }
+
+    .character-table {
+      --bs-table-bg: transparent;
+      --bs-table-color: #f2e5db;
+      margin-bottom: 0;
+    }
+
+    .character-table th,
+    .character-table td {
+      padding: 12px 8px;
+      vertical-align: top;
+    }
+
+    .character-table thead th {
+      background-color: #492d35;
+      color: #ffe2bf;
+    }
+
+    .character-table tbody th {
+      color: #ffe2bf;
+    }
+
+    .character-table tbody tr:nth-child(even) > * {
+      background-color: #2c2024;
+    }
+
+    @media (max-width: 575px) {
+      .character-grid {
+        gap: 12px;
+      }
+
+      .character-card .card-body {
+        padding: 12px 8px;
+      }
+
+      .character-card .card-title {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="characters-header">
+    <h1>მთავარი პერსონაჟები</h1>
+
+    <a href="index.html" class="btn btn-outline-light return-link">
+      ← მთავარ გვერდზე დაბრუნება
+    </a>
+  </header>
+
+  <main class="container pb-5">
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="character-grid">
+          <article class="card shadow character-card tony-card">
+            <img src="tony.jpg" class="card-img-top character-photo" alt="ტონი სოპრანო">
+
+            <div class="card-body text-center">
+              <h2 class="card-title h5">ტონი სოპრანო</h2>
+              <p class="card-text">ასრულებს ჯეიმზ განდოლფინი</p>
+            </div>
+          </article>
+
+          <article class="card shadow character-card carmela-card">
+            <img src="carmela.jpg" class="card-img-top character-photo" alt="კარმელა სოპრანო">
+
+            <div class="card-body text-center">
+              <h2 class="card-title h5">კარმელა სოპრანო</h2>
+              <p class="card-text">ასრულებს იდი ფალკო</p>
+            </div>
+          </article>
+
+          <article class="card shadow character-card melfi-card">
+            <img src="melfi.jpg" class="card-img-top character-photo" alt="ჯენიფერ მელფი">
+
+            <div class="card-body text-center">
+              <h2 class="card-title h5">ჯენიფერ მელფი</h2>
+              <p class="card-text">ასრულებს ლორეინ ბრაკო</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <section class="col-lg-5" aria-labelledby="characters-table-title">
+        <div class="table-panel">
+          <h2 id="characters-table-title" class="h4 mb-3">
+            პერსონაჟების როლი სერიალში
+          </h2>
+
+          <div class="table-responsive">
+            <table class="table table-borderless character-table">
+              <thead>
+                <tr>
+                  <th scope="col">პერსონაჟი</th>
+                  <th scope="col">როლი სერიალში</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <th scope="row">ტონი სოპრანო</th>
+                  <td>მაფიის ლიდერი, რომელიც ოჯახურ ცხოვრებასა და დანაშაულებრივ საქმიანობას შორის ბალანსის პოვნას ცდილობს.</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">კარმელა სოპრანო</th>
+                  <td>ტონის მეუღლე, რომელიც ხშირად დგას არჩევანის წინაშე ოჯახის კეთილდღეობასა და საკუთარ პრინციპებს შორის.</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">ჯენიფერ მელფი</th>
+                  <td>ტონის ფსიქიატრი. მასთან საუბრებში ტონი საკუთარ შიშებსა და ოჯახურ ურთიერთობებზე ლაპარაკობს.</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">კრისტოფერ მოლტისანტი</th>
+                  <td>ტონის ახალგაზრდა თანამოაზრე, რომელსაც მაფიაში დაწინაურებაც უნდა და კინოში საკუთარი ძალების გამოცდაც.</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">სილვიო დანტე</th>
+                  <td>ტონის მრჩეველი და ერთ-ერთი ყველაზე სანდო თანამოაზრე. ის ხშირად ეხმარება ტონის ჯგუფის შიგნით დაძაბულობის მოგვარებაში.</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">პოლი გუალტიერი</th>
+                  <td>ტონის ჯგუფის გამოცდილი წევრი, რომელიც მაფიის ძველ წესებს დიდ მნიშვნელობას ანიჭებს და ხშირად ფიქრობს საკუთარ სტატუსზე.</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">ბობი ბაკალიერი</th>
+                  <td>თავიდან ჯუნიორ სოპრანოსთან მუშაობს, შემდეგ კი ტონის გარემოცვაში უფრო მნიშვნელოვან როლს იკავებს.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
